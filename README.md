@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-# Hi, I'm Aishwarya 👋<br><br>I'm an MSc Artificial Intelligence student passionate about AI, Machine Learning, Python, and solving real-world problems through technology.<br><br>I'm currently learning and building projects in:<br><br>* 🐍 Python<br>* 🤖 Machine Learning<br>* 🧠 Deep Learning<br>* 👁️ Computer Vision<br>* 💬 Natural Language Processing (NLP)<br>* 🗄️ SQL & Databases<br>* 🌐 Git & GitHub<br><br>I'm continuously improving my programming skills by building practical projects and exploring new AI technologies.<br><br>## Goals<br><br>* Build impactful AI applications<br>* Contribute to open-source projects<br>* Keep learning and growing as a developer<br><br>Thanks for visiting my profile!<br>
+# Hi, I'm Aishwarya 👋<br><br>I'm  MSc Artificial Intelligence student passionate about AI, Machine Learning, Python, and solving real-world problems through technology.<br><br>I'm currently learning and building projects in:<br><br>* 🐍 Python<br>* 🤖 Machine Learning<br>* 🧠 Deep Learning<br>* 👁️ Computer Vision<br>* 💬 Natural Language Processing (NLP)<br>* 🗄️ SQL & Databases<br>* 🌐 Git & GitHub<br><br>I'm continuously improving my programming skills by building practical projects and exploring new AI technologies.<br><br>## Goals<br><br>* Build impactful AI applications<br>* Contribute to open-source projects<br>* Keep learning and growing as a developer<br><br>Thanks for visiting my profile!<br>
 
 
 ## 🌐 Socials:
